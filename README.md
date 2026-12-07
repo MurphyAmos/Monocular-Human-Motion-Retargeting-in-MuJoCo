@@ -1,4 +1,5 @@
-# Person Estimation Pipeline
+# Person Pose Distance Estimation Pipeline
+
 
 > **Status: work in progress.** The core pipeline runs and returns per-person pose estimates with distance. Output is displayed live on screen, but there is no saving or export yet.
 
