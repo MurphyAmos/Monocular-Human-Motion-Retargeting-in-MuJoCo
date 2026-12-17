@@ -375,7 +375,6 @@ def get_person_info(CAMERA_PATH, FRAME_COUNT, TARGET_FRAME_RATIO,POSE_MODEL,DEPT
             pose = results_1[0].keypoints.data.cpu().numpy()
             depth = result_frame[0].depth.data.cpu().numpy()
 
-
             # segment people
             seg = SEG_MODEL(frame, retina_masks=True, classes=[0])[0]
 
