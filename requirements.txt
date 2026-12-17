@@ -1,5 +1,5 @@
-text
 ultralytics>=8.4.0
 opencv-python>=4.8.0
 torch>=2.0.0
 numpy>=1.24.0
+mujoco>=3.0.0
